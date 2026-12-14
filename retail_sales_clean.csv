@@ -1,0 +1,651 @@
+Order_ID,Order_Date,Region,Category,Product,Quantity,Unit_Price_PKR,Discount,Sales_PKR,Payment_Method
+ORD-10001,2025-01-01,Karachi,Electronics,Keyboard,4,8909,0.0,35636.0,Bank Transfer
+ORD-10002,2025-01-01,Islamabad,Sports,Dumbbells,4,5974,0.05,22701.2,Card
+ORD-10003,2025-01-02,Lahore,Electronics,Keyboard,4,12230,0.05,46474.0,Cash
+ORD-10004,2025-01-02,Faisalabad,Home & Kitchen,Desk Lamp,1,3280,0.15,2788.0,Card
+ORD-10005,2025-01-03,Islamabad,Electronics,Keyboard,3,16268,0.05,46363.8,Card
+ORD-10006,2025-01-03,Islamabad,Electronics,Smart Watch,1,13842,0.15,11765.7,Card
+ORD-10007,2025-01-04,Islamabad,Sports,Football,1,1431,0.1,1287.9,Card
+ORD-10008,2025-01-04,Karachi,Fashion,Backpack,4,3235,0.1,11646.0,Card
+ORD-10009,2025-01-05,Faisalabad,Beauty,Hair Dryer,3,3812,0.0,11436.0,Bank Transfer
+ORD-10011,2025-01-06,Karachi,Fashion,Hoodie,3,3632,0.0,10896.0,Card
+ORD-10010,2025-01-06,Islamabad,Electronics,Keyboard,1,14839,0.1,13355.1,Bank Transfer
+ORD-10012,2025-01-07,Islamabad,Beauty,Moisturizer,3,3306,0.1,8926.2,Bank Transfer
+ORD-10013,2025-01-07,Lahore,Electronics,Smart Watch,4,6723,0.15,22858.2,Card
+ORD-10014,2025-01-08,Multan,Home & Kitchen,Desk Lamp,5,7966,0.05,37838.5,Card
+ORD-10015,2025-01-08,Islamabad,Home & Kitchen,Cookware Set,1,7641,0.05,7258.95,Card
+ORD-10016,2025-01-09,Faisalabad,Sports,Football,1,5537,0.1,4983.3,Card
+ORD-10017,2025-01-09,Islamabad,Beauty,Face Wash,5,2289,0.05,10872.75,Cash
+ORD-10018,2025-01-10,Lahore,Fashion,T-Shirt,2,4355,0.0,8710.0,Cash
+ORD-10020,2025-01-11,Islamabad,Beauty,Sunscreen,4,1434,0.0,5736.0,Digital Wallet
+ORD-10019,2025-01-11,Multan,Fashion,Hoodie,2,3571,0.15,6070.7,Card
+ORD-10021,2025-01-12,Karachi,Electronics,Headphones,4,5078,0.1,18280.8,Card
+ORD-10022,2025-01-12,Karachi,Sports,Yoga Mat,4,2575,0.1,9270.0,Bank Transfer
+ORD-10023,2025-01-13,Islamabad,Electronics,Smart Watch,4,3167,0.0,12668.0,Cash
+ORD-10024,2025-01-13,Lahore,Fashion,Backpack,1,1299,0.0,1299.0,Digital Wallet
+ORD-10025,2025-01-14,Multan,Sports,Dumbbells,3,745,0.0,2235.0,Card
+ORD-10026,2025-01-15,Islamabad,Home & Kitchen,Water Bottle,4,3272,0.05,12433.6,Digital Wallet
+ORD-10027,2025-01-15,Islamabad,Electronics,Smart Watch,3,9470,0.1,25569.0,Digital Wallet
+ORD-10029,2025-01-16,Faisalabad,Fashion,T-Shirt,4,1389,0.1,5000.4,Digital Wallet
+ORD-10028,2025-01-16,Lahore,Home & Kitchen,Water Bottle,1,985,0.0,985.0,Bank Transfer
+ORD-10030,2025-01-17,Karachi,Beauty,Sunscreen,1,1274,0.0,1274.0,Bank Transfer
+ORD-10031,2025-01-17,Multan,Home & Kitchen,Water Bottle,2,7850,0.0,15700.0,Bank Transfer
+ORD-10032,2025-01-18,Islamabad,Fashion,Backpack,3,2184,0.0,6552.0,Cash
+ORD-10033,2025-01-18,Multan,Fashion,Sneakers,5,1578,0.15,6706.5,Cash
+ORD-10034,2025-01-19,Islamabad,Sports,Yoga Mat,3,2747,0.1,7416.9,Card
+ORD-10035,2025-01-20,Lahore,Sports,Yoga Mat,4,6595,0.15,22423.0,Cash
+ORD-10036,2025-01-20,Faisalabad,Electronics,Wireless Mouse,5,16248,0.1,73116.0,Digital Wallet
+ORD-10037,2025-01-21,Islamabad,Electronics,Wireless Mouse,2,6827,0.05,12971.3,Card
+ORD-10038,2025-01-21,Multan,Electronics,Keyboard,1,4623,0.1,4160.7,Cash
+ORD-10040,2025-01-22,Karachi,Beauty,Face Wash,4,870,0.15,2958.0,Card
+ORD-10039,2025-01-22,Multan,Fashion,Backpack,5,5143,0.15,21857.75,Cash
+ORD-10041,2025-01-23,Lahore,Sports,Football,1,6715,0.1,6043.5,Digital Wallet
+ORD-10042,2025-01-23,Faisalabad,Sports,Football,1,5981,0.0,5981.0,Cash
+ORD-10043,2025-01-24,Multan,Beauty,Sunscreen,1,1089,0.1,980.1,Card
+ORD-10044,2025-01-25,Lahore,Home & Kitchen,Cookware Set,4,6606,0.15,22460.4,Digital Wallet
+ORD-10045,2025-01-25,Faisalabad,Home & Kitchen,Blender,2,6111,0.15,10388.7,Card
+ORD-10046,2025-01-26,Lahore,Home & Kitchen,Blender,2,1878,0.15,3192.6,Card
+ORD-10047,2025-01-26,Karachi,Home & Kitchen,Blender,2,7315,0.15,12435.5,Digital Wallet
+ORD-10049,2025-01-27,Karachi,Sports,Running Bottle,3,1583,0.05,4511.55,Bank Transfer
+ORD-10048,2025-01-27,Multan,Electronics,Headphones,3,7597,0.05,21651.45,Cash
+ORD-10050,2025-01-28,Islamabad,Electronics,Smart Watch,1,4956,0.1,4460.4,Bank Transfer
+ORD-10051,2025-01-29,Multan,Sports,Football,5,6200,0.15,26350.0,Bank Transfer
+ORD-10052,2025-01-29,Multan,Electronics,Headphones,1,16203,0.1,14582.7,Card
+ORD-10053,2025-01-30,Multan,Fashion,T-Shirt,1,6069,0.0,6069.0,Cash
+ORD-10054,2025-01-30,Lahore,Electronics,Headphones,5,12968,0.15,55114.0,Digital Wallet
+ORD-10055,2025-01-31,Karachi,Fashion,Hoodie,3,4341,0.1,11720.7,Digital Wallet
+ORD-10056,2025-01-31,Faisalabad,Home & Kitchen,Water Bottle,3,8069,0.05,22996.65,Bank Transfer
+ORD-10057,2025-02-01,Lahore,Fashion,Sneakers,1,3214,0.1,2892.6,Card
+ORD-10058,2025-02-01,Lahore,Fashion,Backpack,2,2599,0.1,4678.2,Card
+ORD-10059,2025-02-02,Islamabad,Beauty,Hair Dryer,4,3327,0.05,12642.6,Digital Wallet
+ORD-10060,2025-02-03,Karachi,Sports,Football,4,5504,0.1,19814.4,Card
+ORD-10061,2025-02-03,Karachi,Electronics,Smart Watch,1,5078,0.15,4316.3,Digital Wallet
+ORD-10062,2025-02-04,Faisalabad,Beauty,Moisturizer,1,721,0.15,612.85,Cash
+ORD-10063,2025-02-04,Faisalabad,Sports,Running Bottle,1,5608,0.15,4766.8,Digital Wallet
+ORD-10064,2025-02-05,Karachi,Sports,Yoga Mat,2,3931,0.1,7075.8,Cash
+ORD-10065,2025-02-05,Faisalabad,Electronics,Smart Watch,1,11073,0.1,9965.7,Digital Wallet
+ORD-10066,2025-02-06,Faisalabad,Beauty,Moisturizer,3,3938,0.0,11814.0,Cash
+ORD-10068,2025-02-07,Islamabad,Fashion,Backpack,5,5122,0.05,24329.5,Card
+ORD-10067,2025-02-07,Faisalabad,Beauty,Face Wash,3,3902,0.0,11706.0,Bank Transfer
+ORD-10069,2025-02-08,Lahore,Fashion,T-Shirt,5,1200,0.1,5400.0,Cash
+ORD-10070,2025-02-08,Karachi,Beauty,Face Wash,3,3365,0.05,9590.25,Card
+ORD-10071,2025-02-09,Multan,Beauty,Hair Dryer,1,2010,0.05,1909.5,Digital Wallet
+ORD-10072,2025-02-09,Karachi,Beauty,Face Wash,1,3007,0.0,3007.0,Card
+ORD-10073,2025-02-10,Lahore,Beauty,Hair Dryer,3,1598,0.0,4794.0,Bank Transfer
+ORD-10074,2025-02-10,Faisalabad,Sports,Dumbbells,4,882,0.15,2998.8,Card
+ORD-10075,2025-02-11,Faisalabad,Beauty,Hair Dryer,1,491,0.0,491.0,Bank Transfer
+ORD-10076,2025-02-12,Multan,Electronics,Smart Watch,5,15787,0.0,78935.0,Digital Wallet
+ORD-10077,2025-02-12,Karachi,Sports,Yoga Mat,1,831,0.0,831.0,Cash
+ORD-10078,2025-02-13,Lahore,Electronics,Keyboard,4,17676,0.15,60098.4,Cash
+ORD-10079,2025-02-13,Multan,Beauty,Hair Dryer,5,3615,0.15,15363.75,Card
+ORD-10081,2025-02-14,Lahore,Electronics,Keyboard,3,4314,0.0,12942.0,Cash
+ORD-10080,2025-02-14,Islamabad,Electronics,Headphones,2,3642,0.1,6555.6,Bank Transfer
+ORD-10082,2025-02-15,Karachi,Beauty,Moisturizer,5,607,0.1,2731.5,Cash
+ORD-10083,2025-02-15,Karachi,Fashion,Hoodie,3,3087,0.15,7871.85,Card
+ORD-10084,2025-02-16,Islamabad,Sports,Dumbbells,3,6185,0.1,16699.5,Cash
+ORD-10085,2025-02-17,Faisalabad,Fashion,Hoodie,3,3126,0.05,8909.1,Card
+ORD-10086,2025-02-17,Karachi,Sports,Yoga Mat,1,6447,0.05,6124.65,Cash
+ORD-10087,2025-02-18,Faisalabad,Sports,Yoga Mat,5,3338,0.15,14186.5,Card
+ORD-10088,2025-02-18,Faisalabad,Beauty,Hair Dryer,3,1226,0.1,3310.2,Card
+ORD-10089,2025-02-19,Islamabad,Sports,Yoga Mat,2,2043,0.0,4086.0,Card
+ORD-10090,2025-02-19,Lahore,Home & Kitchen,Cookware Set,4,5949,0.05,22606.2,Digital Wallet
+ORD-10091,2025-02-20,Islamabad,Fashion,Backpack,1,3772,0.15,3206.2,Digital Wallet
+ORD-10092,2025-02-21,Lahore,Beauty,Moisturizer,5,2313,0.1,10408.5,Digital Wallet
+ORD-10093,2025-02-21,Karachi,Fashion,Sneakers,3,2926,0.0,8778.0,Digital Wallet
+ORD-10094,2025-02-22,Faisalabad,Sports,Running Bottle,1,3720,0.0,3720.0,Card
+ORD-10095,2025-02-22,Lahore,Electronics,Smart Watch,5,2037,0.05,9675.75,Bank Transfer
+ORD-10096,2025-02-23,Karachi,Electronics,Wireless Mouse,4,12628,0.15,42935.2,Digital Wallet
+ORD-10097,2025-02-23,Lahore,Home & Kitchen,Desk Lamp,3,6813,0.15,17373.15,Digital Wallet
+ORD-10098,2025-02-24,Faisalabad,Beauty,Sunscreen,1,2395,0.0,2395.0,Cash
+ORD-10099,2025-02-24,Multan,Home & Kitchen,Desk Lamp,5,5681,0.15,24144.25,Bank Transfer
+ORD-10100,2025-02-25,Karachi,Electronics,Smart Watch,3,15455,0.15,39410.25,Card
+ORD-10102,2025-02-26,Karachi,Fashion,T-Shirt,2,3543,0.05,6731.7,Cash
+ORD-10101,2025-02-26,Karachi,Home & Kitchen,Water Bottle,5,2455,0.15,10433.75,Bank Transfer
+ORD-10103,2025-02-27,Faisalabad,Fashion,T-Shirt,5,5653,0.05,26851.75,Digital Wallet
+ORD-10104,2025-02-27,Multan,Beauty,Moisturizer,1,2450,0.05,2327.5,Digital Wallet
+ORD-10105,2025-02-28,Multan,Fashion,Sneakers,3,4697,0.05,13386.45,Card
+ORD-10106,2025-02-28,Islamabad,Home & Kitchen,Blender,5,5913,0.1,26608.5,Cash
+ORD-10107,2025-03-01,Lahore,Electronics,Headphones,5,16660,0.0,83300.0,Card
+ORD-10108,2025-03-02,Karachi,Electronics,Headphones,1,11648,0.05,11065.6,Bank Transfer
+ORD-10109,2025-03-02,Multan,Home & Kitchen,Blender,3,6946,0.1,18754.2,Digital Wallet
+ORD-10110,2025-03-03,Lahore,Beauty,Hair Dryer,3,3832,0.1,10346.4,Digital Wallet
+ORD-10111,2025-03-03,Islamabad,Beauty,Hair Dryer,3,2327,0.15,5933.85,Bank Transfer
+ORD-10113,2025-03-04,Faisalabad,Sports,Dumbbells,4,862,0.1,3103.2,Digital Wallet
+ORD-10112,2025-03-04,Multan,Home & Kitchen,Desk Lamp,4,1822,0.05,6923.6,Bank Transfer
+ORD-10114,2025-03-05,Karachi,Home & Kitchen,Desk Lamp,5,3697,0.05,17560.75,Digital Wallet
+ORD-10115,2025-03-05,Multan,Beauty,Face Wash,2,1411,0.05,2680.9,Cash
+ORD-10116,2025-03-06,Faisalabad,Electronics,Wireless Mouse,2,17241,0.1,31033.8,Bank Transfer
+ORD-10117,2025-03-07,Karachi,Beauty,Hair Dryer,1,1895,0.05,1800.25,Digital Wallet
+ORD-10118,2025-03-07,Lahore,Fashion,T-Shirt,4,5677,0.1,20437.2,Bank Transfer
+ORD-10119,2025-03-08,Lahore,Home & Kitchen,Blender,4,8602,0.05,32687.6,Card
+ORD-10120,2025-03-08,Islamabad,Sports,Dumbbells,2,5141,0.1,9253.8,Card
+ORD-10122,2025-03-09,Islamabad,Beauty,Sunscreen,5,1526,0.05,7248.5,Cash
+ORD-10121,2025-03-09,Lahore,Electronics,Headphones,3,16162,0.1,43637.4,Card
+ORD-10123,2025-03-10,Lahore,Electronics,Smart Watch,1,17960,0.0,17960.0,Card
+ORD-10124,2025-03-10,Lahore,Sports,Yoga Mat,3,1127,0.0,3381.0,Cash
+ORD-10125,2025-03-11,Islamabad,Home & Kitchen,Blender,2,6357,0.05,12078.3,Digital Wallet
+ORD-10126,2025-03-12,Lahore,Sports,Running Bottle,4,2818,0.15,9581.2,Cash
+ORD-10127,2025-03-12,Islamabad,Home & Kitchen,Water Bottle,5,5454,0.0,27270.0,Bank Transfer
+ORD-10128,2025-03-13,Lahore,Beauty,Face Wash,2,1625,0.0,3250.0,Digital Wallet
+ORD-10129,2025-03-13,Islamabad,Electronics,Headphones,1,10896,0.1,9806.4,Digital Wallet
+ORD-10131,2025-03-14,Multan,Home & Kitchen,Blender,1,1776,0.05,1687.2,Digital Wallet
+ORD-10130,2025-03-14,Lahore,Home & Kitchen,Desk Lamp,5,3098,0.15,13166.5,Digital Wallet
+ORD-10132,2025-03-15,Lahore,Home & Kitchen,Desk Lamp,3,8967,0.0,26901.0,Cash
+ORD-10133,2025-03-16,Lahore,Electronics,Wireless Mouse,3,2861,0.15,7295.55,Cash
+ORD-10134,2025-03-16,Islamabad,Electronics,Keyboard,1,12096,0.1,10886.4,Cash
+ORD-10135,2025-03-17,Karachi,Sports,Football,3,610,0.05,1738.5,Card
+ORD-10136,2025-03-17,Islamabad,Sports,Yoga Mat,1,787,0.05,747.65,Card
+ORD-10137,2025-03-18,Lahore,Home & Kitchen,Desk Lamp,3,3138,0.1,8472.6,Digital Wallet
+ORD-10138,2025-03-18,Islamabad,Home & Kitchen,Desk Lamp,4,7297,0.15,24809.8,Cash
+ORD-10139,2025-03-19,Karachi,Home & Kitchen,Water Bottle,5,2193,0.05,10416.75,Cash
+ORD-10140,2025-03-19,Faisalabad,Sports,Yoga Mat,1,1582,0.0,1582.0,Bank Transfer
+ORD-10141,2025-03-20,Karachi,Home & Kitchen,Blender,1,5975,0.05,5676.25,Card
+ORD-10142,2025-03-21,Lahore,Sports,Dumbbells,4,6969,0.15,23694.6,Card
+ORD-10143,2025-03-21,Lahore,Fashion,Hoodie,3,6315,0.0,18945.0,Bank Transfer
+ORD-10144,2025-03-22,Islamabad,Sports,Yoga Mat,2,2497,0.0,4994.0,Card
+ORD-10145,2025-03-22,Karachi,Beauty,Sunscreen,5,3196,0.05,15181.0,Bank Transfer
+ORD-10146,2025-03-23,Karachi,Electronics,Smart Watch,4,15492,0.05,58869.6,Digital Wallet
+ORD-10147,2025-03-23,Karachi,Electronics,Smart Watch,2,3841,0.0,7682.0,Digital Wallet
+ORD-10148,2025-03-24,Islamabad,Home & Kitchen,Blender,5,8847,0.15,37599.75,Bank Transfer
+ORD-10150,2025-03-25,Multan,Fashion,Backpack,1,4148,0.1,3733.2,Digital Wallet
+ORD-10149,2025-03-25,Faisalabad,Fashion,T-Shirt,3,1228,0.0,3684.0,Cash
+ORD-10151,2025-03-26,Lahore,Electronics,Wireless Mouse,1,11450,0.15,9732.5,Bank Transfer
+ORD-10152,2025-03-26,Faisalabad,Beauty,Face Wash,3,2974,0.1,8029.8,Bank Transfer
+ORD-10153,2025-03-27,Karachi,Fashion,Hoodie,4,1568,0.15,5331.2,Cash
+ORD-10154,2025-03-27,Faisalabad,Beauty,Sunscreen,3,757,0.15,1930.35,Card
+ORD-10155,2025-03-28,Karachi,Electronics,Smart Watch,3,4219,0.1,11391.3,Digital Wallet
+ORD-10156,2025-03-28,Faisalabad,Sports,Running Bottle,5,6231,0.1,28039.5,Digital Wallet
+ORD-10157,2025-03-29,Faisalabad,Beauty,Sunscreen,3,2880,0.1,7776.0,Digital Wallet
+ORD-10158,2025-03-30,Islamabad,Home & Kitchen,Water Bottle,1,6915,0.15,5877.75,Cash
+ORD-10159,2025-03-30,Lahore,Electronics,Wireless Mouse,3,13846,0.15,35307.3,Digital Wallet
+ORD-10161,2025-03-31,Karachi,Fashion,Sneakers,1,4039,0.0,4039.0,Card
+ORD-10160,2025-03-31,Islamabad,Beauty,Hair Dryer,5,1612,0.1,7254.0,Bank Transfer
+ORD-10163,2025-04-01,Multan,Electronics,Keyboard,4,5746,0.1,20685.6,Card
+ORD-10162,2025-04-01,Karachi,Fashion,Sneakers,2,1460,0.1,2628.0,Card
+ORD-10164,2025-04-02,Islamabad,Fashion,Sneakers,2,1777,0.05,3376.3,Card
+ORD-10165,2025-04-02,Islamabad,Electronics,Wireless Mouse,1,9600,0.1,8640.0,Digital Wallet
+ORD-10166,2025-04-03,Faisalabad,Electronics,Wireless Mouse,2,3993,0.15,6788.1,Digital Wallet
+ORD-10167,2025-04-04,Karachi,Electronics,Keyboard,4,17714,0.05,67313.2,Digital Wallet
+ORD-10168,2025-04-04,Islamabad,Fashion,T-Shirt,3,1262,0.1,3407.4,Bank Transfer
+ORD-10169,2025-04-05,Islamabad,Home & Kitchen,Blender,1,2278,0.05,2164.1,Bank Transfer
+ORD-10170,2025-04-05,Karachi,Beauty,Moisturizer,2,1938,0.15,3294.6,Digital Wallet
+ORD-10172,2025-04-06,Karachi,Fashion,T-Shirt,5,1741,0.05,8269.75,Cash
+ORD-10171,2025-04-06,Karachi,Electronics,Wireless Mouse,4,17052,0.1,61387.2,Card
+ORD-10173,2025-04-07,Islamabad,Sports,Dumbbells,1,2771,0.1,2493.9,Bank Transfer
+ORD-10174,2025-04-08,Karachi,Fashion,Sneakers,2,1635,0.15,2779.5,Digital Wallet
+ORD-10175,2025-04-08,Islamabad,Fashion,Backpack,2,3319,0.15,5642.3,Card
+ORD-10176,2025-04-09,Karachi,Electronics,Headphones,1,4756,0.15,4042.6,Cash
+ORD-10177,2025-04-09,Karachi,Fashion,Backpack,5,1653,0.05,7851.75,Cash
+ORD-10178,2025-04-10,Islamabad,Sports,Yoga Mat,2,6814,0.05,12946.6,Bank Transfer
+ORD-10179,2025-04-10,Islamabad,Beauty,Face Wash,5,3504,0.05,16644.0,Digital Wallet
+ORD-10180,2025-04-11,Karachi,Electronics,Keyboard,5,12846,0.05,61018.5,Digital Wallet
+ORD-10181,2025-04-11,Multan,Beauty,Moisturizer,1,3543,0.0,3543.0,Bank Transfer
+ORD-10182,2025-04-12,Multan,Home & Kitchen,Water Bottle,4,5652,0.05,21477.6,Cash
+ORD-10183,2025-04-13,Lahore,Fashion,Sneakers,4,3217,0.05,12224.6,Cash
+ORD-10184,2025-04-13,Faisalabad,Sports,Dumbbells,2,2538,0.1,4568.4,Bank Transfer
+ORD-10185,2025-04-14,Faisalabad,Electronics,Headphones,4,17190,0.0,68760.0,Digital Wallet
+ORD-10186,2025-04-14,Lahore,Sports,Dumbbells,1,5376,0.1,4838.4,Digital Wallet
+ORD-10187,2025-04-15,Lahore,Home & Kitchen,Cookware Set,4,3501,0.1,12603.6,Bank Transfer
+ORD-10188,2025-04-15,Faisalabad,Beauty,Sunscreen,3,3135,0.1,8464.5,Digital Wallet
+ORD-10189,2025-04-16,Islamabad,Fashion,Sneakers,1,3035,0.05,2883.25,Card
+ORD-10191,2025-04-17,Lahore,Sports,Football,5,6108,0.15,25959.0,Digital Wallet
+ORD-10190,2025-04-17,Lahore,Electronics,Keyboard,1,7063,0.1,6356.7,Cash
+ORD-10192,2025-04-18,Lahore,Beauty,Face Wash,1,926,0.05,879.7,Bank Transfer
+ORD-10193,2025-04-18,Multan,Sports,Running Bottle,4,5088,0.15,17299.2,Bank Transfer
+ORD-10194,2025-04-19,Islamabad,Beauty,Moisturizer,2,1617,0.15,2748.9,Card
+ORD-10195,2025-04-19,Faisalabad,Home & Kitchen,Cookware Set,3,4340,0.15,11067.0,Card
+ORD-10196,2025-04-20,Faisalabad,Home & Kitchen,Blender,5,3721,0.1,16744.5,Card
+ORD-10197,2025-04-20,Multan,Home & Kitchen,Cookware Set,5,3000,0.15,12750.0,Card
+ORD-10198,2025-04-21,Karachi,Sports,Running Bottle,5,2092,0.15,8891.0,Card
+ORD-10199,2025-04-22,Lahore,Beauty,Sunscreen,4,2808,0.05,10670.4,Card
+ORD-10200,2025-04-22,Islamabad,Home & Kitchen,Water Bottle,3,6553,0.15,16710.15,Cash
+ORD-10202,2025-04-23,Multan,Beauty,Moisturizer,1,4194,0.0,4194.0,Cash
+ORD-10201,2025-04-23,Karachi,Fashion,T-Shirt,1,3335,0.0,3335.0,Bank Transfer
+ORD-10203,2025-04-24,Karachi,Electronics,Headphones,3,11838,0.1,31962.6,Digital Wallet
+ORD-10204,2025-04-24,Islamabad,Electronics,Smart Watch,4,5840,0.1,21024.0,Cash
+ORD-10205,2025-04-25,Islamabad,Beauty,Hair Dryer,3,2324,0.0,6972.0,Card
+ORD-10206,2025-04-25,Karachi,Beauty,Hair Dryer,4,4197,0.1,15109.2,Cash
+ORD-10207,2025-04-26,Islamabad,Beauty,Moisturizer,1,1528,0.0,1528.0,Cash
+ORD-10208,2025-04-27,Multan,Electronics,Headphones,4,14162,0.15,48150.8,Digital Wallet
+ORD-10209,2025-04-27,Islamabad,Sports,Football,2,5728,0.0,11456.0,Cash
+ORD-10211,2025-04-28,Faisalabad,Fashion,T-Shirt,3,2014,0.15,5135.7,Cash
+ORD-10210,2025-04-28,Lahore,Sports,Football,1,2685,0.0,2685.0,Bank Transfer
+ORD-10212,2025-04-29,Karachi,Electronics,Headphones,4,13897,0.0,55588.0,Digital Wallet
+ORD-10213,2025-04-29,Lahore,Fashion,Hoodie,3,3337,0.05,9510.45,Bank Transfer
+ORD-10214,2025-04-30,Faisalabad,Beauty,Moisturizer,2,2315,0.15,3935.5,Card
+ORD-10215,2025-05-01,Karachi,Fashion,Sneakers,3,4327,0.15,11033.85,Digital Wallet
+ORD-10216,2025-05-01,Faisalabad,Electronics,Headphones,1,4429,0.05,4207.55,Digital Wallet
+ORD-10217,2025-05-02,Multan,Sports,Yoga Mat,5,3114,0.0,15570.0,Digital Wallet
+ORD-10218,2025-05-02,Multan,Sports,Running Bottle,5,3628,0.1,16326.0,Card
+ORD-10219,2025-05-03,Faisalabad,Fashion,Backpack,1,5026,0.05,4774.7,Card
+ORD-10220,2025-05-03,Lahore,Electronics,Smart Watch,1,16881,0.05,16036.95,Card
+ORD-10222,2025-05-04,Lahore,Home & Kitchen,Blender,2,6398,0.0,12796.0,Cash
+ORD-10221,2025-05-04,Lahore,Fashion,Hoodie,1,2721,0.15,2312.85,Cash
+ORD-10223,2025-05-05,Multan,Electronics,Wireless Mouse,3,16291,0.15,41542.05,Cash
+ORD-10224,2025-05-06,Islamabad,Home & Kitchen,Desk Lamp,3,4982,0.0,14946.0,Bank Transfer
+ORD-10225,2025-05-06,Lahore,Home & Kitchen,Blender,2,2741,0.05,5207.9,Cash
+ORD-10226,2025-05-07,Lahore,Home & Kitchen,Cookware Set,1,6503,0.05,6177.85,Card
+ORD-10227,2025-05-07,Lahore,Fashion,T-Shirt,3,2685,0.05,7652.25,Digital Wallet
+ORD-10228,2025-05-08,Islamabad,Sports,Yoga Mat,5,925,0.0,4625.0,Bank Transfer
+ORD-10229,2025-05-08,Islamabad,Home & Kitchen,Blender,1,7386,0.1,6647.4,Cash
+ORD-10231,2025-05-09,Islamabad,Sports,Running Bottle,5,3791,0.1,17059.5,Card
+ORD-10230,2025-05-09,Karachi,Sports,Football,1,3597,0.15,3057.45,Bank Transfer
+ORD-10232,2025-05-10,Faisalabad,Sports,Running Bottle,2,3609,0.0,7218.0,Card
+ORD-10233,2025-05-11,Lahore,Fashion,T-Shirt,5,5331,0.1,23989.5,Bank Transfer
+ORD-10234,2025-05-11,Faisalabad,Home & Kitchen,Water Bottle,3,4159,0.15,10605.45,Card
+ORD-10235,2025-05-12,Faisalabad,Beauty,Sunscreen,2,1858,0.05,3530.2,Card
+ORD-10236,2025-05-12,Lahore,Home & Kitchen,Water Bottle,2,1506,0.0,3012.0,Cash
+ORD-10238,2025-05-13,Multan,Fashion,Backpack,5,6079,0.1,27355.5,Cash
+ORD-10237,2025-05-13,Faisalabad,Home & Kitchen,Cookware Set,5,2745,0.15,11666.25,Bank Transfer
+ORD-10239,2025-05-14,Karachi,Beauty,Hair Dryer,5,3901,0.15,16579.25,Bank Transfer
+ORD-10240,2025-05-15,Karachi,Electronics,Keyboard,4,16597,0.1,59749.2,Digital Wallet
+ORD-10241,2025-05-15,Lahore,Fashion,Sneakers,2,3322,0.15,5647.4,Digital Wallet
+ORD-10243,2025-05-16,Multan,Electronics,Headphones,2,10491,0.15,17834.7,Digital Wallet
+ORD-10242,2025-05-16,Islamabad,Sports,Running Bottle,2,4901,0.0,9802.0,Digital Wallet
+ORD-10244,2025-05-17,Lahore,Electronics,Keyboard,3,17386,0.0,52158.0,Digital Wallet
+ORD-10245,2025-05-17,Islamabad,Home & Kitchen,Water Bottle,2,9346,0.15,15888.2,Digital Wallet
+ORD-10246,2025-05-18,Karachi,Fashion,T-Shirt,3,1386,0.15,3534.3,Card
+ORD-10247,2025-05-18,Islamabad,Beauty,Sunscreen,4,3972,0.1,14299.2,Card
+ORD-10248,2025-05-19,Karachi,Beauty,Moisturizer,1,1831,0.1,1647.9,Cash
+ORD-10249,2025-05-20,Karachi,Home & Kitchen,Water Bottle,5,2743,0.1,12343.5,Card
+ORD-10250,2025-05-20,Islamabad,Fashion,T-Shirt,1,6194,0.15,5264.9,Digital Wallet
+ORD-10252,2025-05-21,Faisalabad,Home & Kitchen,Water Bottle,1,4076,0.15,3464.6,Cash
+ORD-10251,2025-05-21,Islamabad,Fashion,T-Shirt,3,6446,0.05,18371.1,Cash
+ORD-10253,2025-05-22,Multan,Fashion,Backpack,3,3728,0.05,10624.8,Digital Wallet
+ORD-10254,2025-05-22,Faisalabad,Sports,Running Bottle,1,6596,0.0,6596.0,Bank Transfer
+ORD-10255,2025-05-23,Karachi,Electronics,Keyboard,5,10992,0.15,46716.0,Cash
+ORD-10256,2025-05-24,Karachi,Sports,Football,2,1866,0.15,3172.2,Cash
+ORD-10257,2025-05-24,Multan,Beauty,Hair Dryer,1,882,0.1,793.8,Card
+ORD-10258,2025-05-25,Multan,Sports,Dumbbells,1,3083,0.1,2774.7,Digital Wallet
+ORD-10259,2025-05-25,Lahore,Fashion,Hoodie,3,5132,0.15,13086.6,Card
+ORD-10260,2025-05-26,Faisalabad,Fashion,T-Shirt,2,1220,0.15,2074.0,Card
+ORD-10261,2025-05-26,Lahore,Electronics,Keyboard,5,11717,0.15,49797.25,Card
+ORD-10263,2025-05-27,Islamabad,Home & Kitchen,Blender,2,1444,0.0,2888.0,Card
+ORD-10262,2025-05-27,Karachi,Sports,Running Bottle,2,6175,0.15,10497.5,Cash
+ORD-10264,2025-05-28,Multan,Sports,Football,3,3847,0.15,9809.85,Bank Transfer
+ORD-10265,2025-05-29,Lahore,Beauty,Hair Dryer,4,826,0.05,3138.8,Card
+ORD-10266,2025-05-29,Islamabad,Home & Kitchen,Cookware Set,5,3700,0.1,16650.0,Cash
+ORD-10267,2025-05-30,Lahore,Beauty,Sunscreen,1,1015,0.15,862.75,Digital Wallet
+ORD-10268,2025-05-30,Islamabad,Beauty,Hair Dryer,1,1114,0.0,1114.0,Card
+ORD-10269,2025-05-31,Islamabad,Home & Kitchen,Cookware Set,1,4655,0.0,4655.0,Bank Transfer
+ORD-10270,2025-05-31,Faisalabad,Home & Kitchen,Desk Lamp,3,7211,0.0,21633.0,Bank Transfer
+ORD-10271,2025-06-01,Islamabad,Beauty,Face Wash,3,2278,0.05,6492.3,Bank Transfer
+ORD-10272,2025-06-01,Islamabad,Electronics,Keyboard,5,13458,0.05,63925.5,Bank Transfer
+ORD-10273,2025-06-02,Faisalabad,Electronics,Keyboard,4,12023,0.15,40878.2,Digital Wallet
+ORD-10274,2025-06-03,Karachi,Sports,Dumbbells,2,2963,0.1,5333.4,Bank Transfer
+ORD-10275,2025-06-03,Karachi,Home & Kitchen,Water Bottle,3,7308,0.05,20827.8,Card
+ORD-10276,2025-06-04,Karachi,Beauty,Face Wash,4,1435,0.0,5740.0,Digital Wallet
+ORD-10277,2025-06-04,Multan,Sports,Yoga Mat,2,3988,0.0,7976.0,Bank Transfer
+ORD-10278,2025-06-05,Multan,Beauty,Face Wash,4,1759,0.05,6684.2,Cash
+ORD-10279,2025-06-05,Faisalabad,Fashion,Sneakers,2,2918,0.15,4960.6,Cash
+ORD-10280,2025-06-06,Lahore,Electronics,Headphones,3,5692,0.15,14514.6,Card
+ORD-10282,2025-06-07,Lahore,Fashion,Backpack,2,5060,0.05,9614.0,Cash
+ORD-10281,2025-06-07,Islamabad,Home & Kitchen,Desk Lamp,2,4002,0.0,8004.0,Card
+ORD-10284,2025-06-08,Islamabad,Sports,Football,3,4591,0.15,11707.05,Bank Transfer
+ORD-10283,2025-06-08,Faisalabad,Electronics,Headphones,4,6708,0.1,24148.8,Cash
+ORD-10285,2025-06-09,Karachi,Home & Kitchen,Desk Lamp,5,7706,0.15,32750.5,Bank Transfer
+ORD-10286,2025-06-09,Faisalabad,Electronics,Smart Watch,3,9392,0.1,25358.4,Bank Transfer
+ORD-10287,2025-06-10,Multan,Beauty,Hair Dryer,5,1147,0.0,5735.0,Digital Wallet
+ORD-10288,2025-06-10,Faisalabad,Sports,Dumbbells,5,1420,0.05,6745.0,Card
+ORD-10289,2025-06-11,Lahore,Sports,Dumbbells,4,4164,0.1,14990.4,Cash
+ORD-10290,2025-06-12,Karachi,Electronics,Wireless Mouse,1,13896,0.05,13201.2,Digital Wallet
+ORD-10291,2025-06-12,Lahore,Electronics,Smart Watch,4,4909,0.15,16690.6,Digital Wallet
+ORD-10292,2025-06-13,Multan,Sports,Running Bottle,1,3289,0.0,3289.0,Card
+ORD-10293,2025-06-13,Lahore,Fashion,Hoodie,3,731,0.1,1973.7,Digital Wallet
+ORD-10295,2025-06-14,Islamabad,Home & Kitchen,Cookware Set,2,1232,0.15,2094.4,Bank Transfer
+ORD-10294,2025-06-14,Faisalabad,Beauty,Moisturizer,4,3573,0.0,14292.0,Cash
+ORD-10296,2025-06-15,Lahore,Sports,Running Bottle,1,1599,0.05,1519.05,Cash
+ORD-10297,2025-06-16,Faisalabad,Electronics,Wireless Mouse,3,8442,0.1,22793.4,Bank Transfer
+ORD-10298,2025-06-16,Karachi,Beauty,Face Wash,5,1932,0.15,8211.0,Cash
+ORD-10299,2025-06-17,Lahore,Sports,Dumbbells,1,3596,0.0,3596.0,Cash
+ORD-10300,2025-06-17,Islamabad,Electronics,Headphones,3,5655,0.15,14420.25,Digital Wallet
+ORD-10301,2025-06-18,Multan,Beauty,Sunscreen,4,1447,0.0,5788.0,Bank Transfer
+ORD-10302,2025-06-18,Karachi,Home & Kitchen,Desk Lamp,2,6335,0.0,12670.0,Cash
+ORD-10304,2025-06-19,Karachi,Sports,Yoga Mat,2,4065,0.05,7723.5,Bank Transfer
+ORD-10303,2025-06-19,Multan,Beauty,Moisturizer,3,1892,0.1,5108.4,Cash
+ORD-10305,2025-06-20,Faisalabad,Home & Kitchen,Desk Lamp,4,7615,0.0,30460.0,Digital Wallet
+ORD-10306,2025-06-21,Karachi,Home & Kitchen,Blender,5,9367,0.15,39809.75,Bank Transfer
+ORD-10307,2025-06-21,Islamabad,Beauty,Sunscreen,3,1572,0.1,4244.4,Bank Transfer
+ORD-10308,2025-06-22,Faisalabad,Home & Kitchen,Desk Lamp,2,9164,0.0,18328.0,Bank Transfer
+ORD-10309,2025-06-22,Multan,Fashion,Backpack,2,5321,0.05,10109.9,Cash
+ORD-10310,2025-06-23,Faisalabad,Beauty,Hair Dryer,5,1737,0.1,7816.5,Card
+ORD-10311,2025-06-23,Lahore,Electronics,Keyboard,2,3319,0.0,6638.0,Bank Transfer
+ORD-10313,2025-06-24,Karachi,Fashion,Sneakers,2,2406,0.15,4090.2,Card
+ORD-10312,2025-06-24,Lahore,Beauty,Moisturizer,2,3757,0.05,7138.3,Digital Wallet
+ORD-10314,2025-06-25,Islamabad,Fashion,Hoodie,4,3968,0.0,15872.0,Card
+ORD-10315,2025-06-26,Karachi,Sports,Running Bottle,4,6648,0.15,22603.2,Card
+ORD-10316,2025-06-26,Lahore,Beauty,Moisturizer,2,3235,0.15,5499.5,Cash
+ORD-10317,2025-06-27,Karachi,Home & Kitchen,Cookware Set,3,3013,0.05,8587.05,Card
+ORD-10318,2025-06-27,Karachi,Sports,Football,4,6539,0.1,23540.4,Card
+ORD-10320,2025-06-28,Faisalabad,Fashion,Hoodie,3,1517,0.15,3868.35,Digital Wallet
+ORD-10319,2025-06-28,Multan,Electronics,Headphones,1,12175,0.15,10348.75,Cash
+ORD-10321,2025-06-29,Karachi,Sports,Football,5,1176,0.0,5880.0,Card
+ORD-10322,2025-06-30,Faisalabad,Electronics,Wireless Mouse,5,3220,0.15,13685.0,Bank Transfer
+ORD-10323,2025-06-30,Islamabad,Electronics,Keyboard,1,12020,0.05,11419.0,Digital Wallet
+ORD-10325,2025-07-01,Lahore,Beauty,Sunscreen,3,3438,0.1,9282.6,Digital Wallet
+ORD-10324,2025-07-01,Islamabad,Beauty,Sunscreen,3,2177,0.0,6531.0,Digital Wallet
+ORD-10326,2025-07-02,Faisalabad,Beauty,Moisturizer,5,3307,0.05,15708.25,Cash
+ORD-10327,2025-07-02,Lahore,Home & Kitchen,Cookware Set,4,3437,0.0,13748.0,Card
+ORD-10328,2025-07-03,Lahore,Home & Kitchen,Water Bottle,4,2234,0.0,8936.0,Bank Transfer
+ORD-10329,2025-07-03,Islamabad,Beauty,Moisturizer,3,3254,0.0,9762.0,Card
+ORD-10330,2025-07-04,Multan,Electronics,Keyboard,2,7156,0.0,14312.0,Digital Wallet
+ORD-10331,2025-07-05,Faisalabad,Home & Kitchen,Cookware Set,1,4963,0.0,4963.0,Bank Transfer
+ORD-10332,2025-07-05,Karachi,Sports,Running Bottle,3,6991,0.1,18875.7,Cash
+ORD-10334,2025-07-06,Islamabad,Sports,Dumbbells,3,1521,0.0,4563.0,Cash
+ORD-10333,2025-07-06,Islamabad,Home & Kitchen,Cookware Set,4,8826,0.1,31773.6,Digital Wallet
+ORD-10335,2025-07-07,Islamabad,Beauty,Sunscreen,2,3096,0.0,6192.0,Digital Wallet
+ORD-10336,2025-07-07,Lahore,Electronics,Wireless Mouse,5,17462,0.05,82944.5,Bank Transfer
+ORD-10337,2025-07-08,Islamabad,Fashion,Sneakers,2,1587,0.15,2697.9,Cash
+ORD-10338,2025-07-09,Lahore,Beauty,Sunscreen,5,1250,0.05,5937.5,Card
+ORD-10339,2025-07-09,Islamabad,Beauty,Sunscreen,4,433,0.0,1732.0,Card
+ORD-10340,2025-07-10,Faisalabad,Beauty,Moisturizer,5,1174,0.1,5283.0,Digital Wallet
+ORD-10341,2025-07-10,Multan,Fashion,Sneakers,5,2101,0.15,8929.25,Bank Transfer
+ORD-10343,2025-07-11,Lahore,Home & Kitchen,Cookware Set,3,7342,0.05,20924.7,Bank Transfer
+ORD-10342,2025-07-11,Karachi,Beauty,Hair Dryer,2,2479,0.1,4462.2,Bank Transfer
+ORD-10344,2025-07-12,Karachi,Electronics,Headphones,1,10424,0.0,10424.0,Digital Wallet
+ORD-10345,2025-07-12,Faisalabad,Sports,Dumbbells,1,1732,0.05,1645.4,Digital Wallet
+ORD-10346,2025-07-13,Karachi,Fashion,Backpack,1,1018,0.0,1018.0,Digital Wallet
+ORD-10347,2025-07-14,Karachi,Electronics,Wireless Mouse,3,11626,0.05,33134.1,Card
+ORD-10348,2025-07-14,Lahore,Sports,Dumbbells,5,4401,0.15,18704.25,Bank Transfer
+ORD-10349,2025-07-15,Islamabad,Beauty,Face Wash,5,935,0.0,4675.0,Digital Wallet
+ORD-10350,2025-07-15,Faisalabad,Sports,Running Bottle,3,5538,0.05,15783.3,Cash
+ORD-10352,2025-07-16,Karachi,Beauty,Face Wash,4,3479,0.1,12524.4,Cash
+ORD-10351,2025-07-16,Islamabad,Beauty,Face Wash,1,1764,0.05,1675.8,Bank Transfer
+ORD-10353,2025-07-17,Lahore,Sports,Football,4,872,0.15,2964.8,Bank Transfer
+ORD-10354,2025-07-17,Islamabad,Home & Kitchen,Blender,3,2101,0.15,5357.55,Cash
+ORD-10355,2025-07-18,Karachi,Beauty,Hair Dryer,3,2369,0.1,6396.3,Digital Wallet
+ORD-10356,2025-07-19,Faisalabad,Beauty,Moisturizer,5,4088,0.1,18396.0,Cash
+ORD-10357,2025-07-19,Islamabad,Electronics,Keyboard,1,11744,0.1,10569.6,Bank Transfer
+ORD-10358,2025-07-20,Islamabad,Electronics,Smart Watch,4,13283,0.15,45162.2,Card
+ORD-10359,2025-07-20,Lahore,Beauty,Moisturizer,3,895,0.0,2685.0,Digital Wallet
+ORD-10361,2025-07-21,Faisalabad,Sports,Running Bottle,4,2146,0.1,7725.6,Card
+ORD-10360,2025-07-21,Karachi,Electronics,Headphones,2,13597,0.1,24474.6,Cash
+ORD-10362,2025-07-22,Islamabad,Sports,Yoga Mat,2,4070,0.0,8140.0,Cash
+ORD-10364,2025-07-23,Karachi,Fashion,Backpack,2,5605,0.15,9528.5,Card
+ORD-10363,2025-07-23,Faisalabad,Beauty,Moisturizer,5,1977,0.15,8402.25,Cash
+ORD-10365,2025-07-24,Islamabad,Sports,Running Bottle,2,6264,0.1,11275.2,Card
+ORD-10366,2025-07-24,Islamabad,Electronics,Headphones,1,4830,0.05,4588.5,Cash
+ORD-10367,2025-07-25,Karachi,Fashion,Sneakers,4,3841,0.05,14595.8,Bank Transfer
+ORD-10368,2025-07-25,Islamabad,Beauty,Sunscreen,2,812,0.0,1624.0,Cash
+ORD-10369,2025-07-26,Islamabad,Fashion,Sneakers,2,5135,0.15,8729.5,Cash
+ORD-10370,2025-07-26,Faisalabad,Home & Kitchen,Blender,1,7405,0.05,7034.75,Cash
+ORD-10371,2025-07-27,Faisalabad,Electronics,Keyboard,5,17066,0.0,85330.0,Digital Wallet
+ORD-10373,2025-07-28,Multan,Fashion,Sneakers,5,3809,0.0,19045.0,Cash
+ORD-10372,2025-07-28,Faisalabad,Fashion,Hoodie,4,4367,0.15,14847.8,Cash
+ORD-10374,2025-07-29,Karachi,Electronics,Wireless Mouse,3,3467,0.05,9880.95,Digital Wallet
+ORD-10375,2025-07-29,Lahore,Fashion,Sneakers,1,1903,0.15,1617.55,Digital Wallet
+ORD-10376,2025-07-30,Multan,Home & Kitchen,Blender,1,972,0.1,874.8,Digital Wallet
+ORD-10377,2025-07-30,Lahore,Sports,Football,5,3468,0.0,17340.0,Card
+ORD-10378,2025-07-31,Faisalabad,Sports,Running Bottle,2,2051,0.0,4102.0,Card
+ORD-10379,2025-08-01,Karachi,Electronics,Wireless Mouse,3,8147,0.05,23218.95,Bank Transfer
+ORD-10380,2025-08-01,Islamabad,Beauty,Sunscreen,2,1725,0.1,3105.0,Card
+ORD-10381,2025-08-02,Multan,Beauty,Sunscreen,1,1410,0.0,1410.0,Card
+ORD-10382,2025-08-02,Faisalabad,Fashion,Backpack,1,3568,0.0,3568.0,Bank Transfer
+ORD-10384,2025-08-03,Multan,Beauty,Moisturizer,5,1018,0.1,4581.0,Bank Transfer
+ORD-10383,2025-08-03,Faisalabad,Fashion,T-Shirt,2,5957,0.0,11914.0,Card
+ORD-10385,2025-08-04,Lahore,Beauty,Face Wash,3,679,0.1,1833.3,Card
+ORD-10386,2025-08-04,Lahore,Electronics,Keyboard,1,14103,0.0,14103.0,Card
+ORD-10387,2025-08-05,Lahore,Fashion,T-Shirt,5,3125,0.05,14843.75,Card
+ORD-10388,2025-08-06,Lahore,Electronics,Smart Watch,1,5460,0.15,4641.0,Digital Wallet
+ORD-10389,2025-08-06,Faisalabad,Electronics,Smart Watch,4,10415,0.0,41660.0,Bank Transfer
+ORD-10390,2025-08-07,Faisalabad,Sports,Football,5,5171,0.15,21976.75,Card
+ORD-10391,2025-08-07,Karachi,Electronics,Keyboard,3,3328,0.0,9984.0,Card
+ORD-10392,2025-08-08,Islamabad,Beauty,Face Wash,1,3437,0.1,3093.3,Digital Wallet
+ORD-10393,2025-08-08,Islamabad,Fashion,T-Shirt,4,6377,0.1,22957.2,Card
+ORD-10394,2025-08-09,Multan,Fashion,Hoodie,2,3165,0.05,6013.5,Digital Wallet
+ORD-10395,2025-08-09,Lahore,Sports,Football,4,3273,0.05,12437.4,Card
+ORD-10396,2025-08-10,Islamabad,Home & Kitchen,Blender,1,6132,0.05,5825.4,Digital Wallet
+ORD-10397,2025-08-11,Multan,Sports,Football,4,6792,0.1,24451.2,Cash
+ORD-10398,2025-08-11,Lahore,Electronics,Keyboard,3,10845,0.1,29281.5,Card
+ORD-10399,2025-08-12,Karachi,Electronics,Keyboard,5,3666,0.05,17413.5,Card
+ORD-10400,2025-08-12,Karachi,Home & Kitchen,Blender,5,5275,0.05,25056.25,Bank Transfer
+ORD-10402,2025-08-13,Faisalabad,Home & Kitchen,Water Bottle,4,4950,0.0,19800.0,Digital Wallet
+ORD-10401,2025-08-13,Lahore,Fashion,T-Shirt,2,2215,0.05,4208.5,Cash
+ORD-10403,2025-08-14,Karachi,Beauty,Sunscreen,2,3329,0.15,5659.3,Digital Wallet
+ORD-10405,2025-08-15,Faisalabad,Beauty,Sunscreen,2,3664,0.05,6961.6,Bank Transfer
+ORD-10404,2025-08-15,Faisalabad,Electronics,Smart Watch,5,12407,0.05,58933.25,Card
+ORD-10406,2025-08-16,Islamabad,Electronics,Smart Watch,1,3687,0.1,3318.3,Cash
+ORD-10407,2025-08-16,Lahore,Beauty,Hair Dryer,5,2255,0.15,9583.75,Digital Wallet
+ORD-10408,2025-08-17,Islamabad,Fashion,Hoodie,3,2421,0.05,6899.85,Card
+ORD-10409,2025-08-17,Lahore,Beauty,Sunscreen,1,1567,0.05,1488.65,Cash
+ORD-10410,2025-08-18,Lahore,Fashion,Backpack,3,5176,0.1,13975.2,Digital Wallet
+ORD-10411,2025-08-18,Islamabad,Fashion,Backpack,1,5988,0.1,5389.2,Digital Wallet
+ORD-10412,2025-08-19,Karachi,Beauty,Moisturizer,5,752,0.1,3384.0,Cash
+ORD-10414,2025-08-20,Karachi,Beauty,Sunscreen,4,3702,0.0,14808.0,Bank Transfer
+ORD-10413,2025-08-20,Faisalabad,Beauty,Hair Dryer,1,3569,0.1,3212.1,Digital Wallet
+ORD-10415,2025-08-21,Karachi,Beauty,Face Wash,1,2255,0.0,2255.0,Digital Wallet
+ORD-10416,2025-08-21,Faisalabad,Fashion,Backpack,4,1885,0.15,6409.0,Digital Wallet
+ORD-10417,2025-08-22,Faisalabad,Electronics,Wireless Mouse,2,6535,0.1,11763.0,Cash
+ORD-10418,2025-08-22,Multan,Fashion,Backpack,2,929,0.0,1858.0,Cash
+ORD-10419,2025-08-23,Islamabad,Sports,Dumbbells,5,3618,0.0,18090.0,Digital Wallet
+ORD-10420,2025-08-24,Faisalabad,Home & Kitchen,Blender,2,5717,0.1,10290.6,Digital Wallet
+ORD-10421,2025-08-24,Lahore,Beauty,Hair Dryer,5,411,0.15,1746.75,Cash
+ORD-10422,2025-08-25,Multan,Fashion,Sneakers,1,5131,0.15,4361.35,Cash
+ORD-10423,2025-08-25,Multan,Sports,Yoga Mat,1,2281,0.05,2166.95,Card
+ORD-10425,2025-08-26,Multan,Fashion,Hoodie,2,4968,0.0,9936.0,Digital Wallet
+ORD-10424,2025-08-26,Karachi,Fashion,T-Shirt,1,4027,0.1,3624.3,Card
+ORD-10426,2025-08-27,Islamabad,Fashion,Backpack,3,1101,0.0,3303.0,Bank Transfer
+ORD-10427,2025-08-27,Multan,Sports,Football,1,6120,0.1,5508.0,Cash
+ORD-10428,2025-08-28,Islamabad,Electronics,Headphones,1,16190,0.0,16190.0,Bank Transfer
+ORD-10429,2025-08-29,Multan,Beauty,Sunscreen,2,506,0.15,860.2,Card
+ORD-10430,2025-08-29,Karachi,Electronics,Smart Watch,5,17109,0.15,72713.25,Bank Transfer
+ORD-10431,2025-08-30,Islamabad,Sports,Dumbbells,4,2946,0.05,11194.8,Card
+ORD-10432,2025-08-30,Karachi,Home & Kitchen,Water Bottle,2,7485,0.05,14221.5,Cash
+ORD-10434,2025-08-31,Karachi,Fashion,Sneakers,1,749,0.15,636.65,Digital Wallet
+ORD-10433,2025-08-31,Multan,Sports,Running Bottle,2,5040,0.15,8568.0,Cash
+ORD-10436,2025-09-01,Lahore,Fashion,Backpack,1,4152,0.05,3944.4,Cash
+ORD-10435,2025-09-01,Faisalabad,Fashion,T-Shirt,2,1318,0.05,2504.2,Digital Wallet
+ORD-10437,2025-09-02,Faisalabad,Home & Kitchen,Blender,2,6029,0.1,10852.2,Card
+ORD-10438,2025-09-03,Multan,Sports,Football,5,5375,0.05,25531.25,Card
+ORD-10439,2025-09-03,Islamabad,Home & Kitchen,Desk Lamp,3,9281,0.0,27843.0,Digital Wallet
+ORD-10440,2025-09-04,Multan,Home & Kitchen,Water Bottle,1,9299,0.0,9299.0,Digital Wallet
+ORD-10441,2025-09-04,Multan,Beauty,Face Wash,1,3583,0.0,3583.0,Digital Wallet
+ORD-10442,2025-09-05,Karachi,Beauty,Face Wash,1,2800,0.15,2380.0,Digital Wallet
+ORD-10443,2025-09-05,Multan,Sports,Dumbbells,5,5062,0.0,25310.0,Cash
+ORD-10444,2025-09-06,Islamabad,Home & Kitchen,Blender,4,6675,0.15,22695.0,Cash
+ORD-10446,2025-09-07,Karachi,Home & Kitchen,Desk Lamp,3,3869,0.1,10446.3,Bank Transfer
+ORD-10445,2025-09-07,Karachi,Electronics,Wireless Mouse,4,10538,0.0,42152.0,Card
+ORD-10447,2025-09-08,Karachi,Fashion,Hoodie,4,6190,0.15,21046.0,Cash
+ORD-10448,2025-09-08,Lahore,Fashion,Hoodie,3,5763,0.0,17289.0,Bank Transfer
+ORD-10449,2025-09-09,Islamabad,Electronics,Wireless Mouse,1,13691,0.15,11637.35,Card
+ORD-10450,2025-09-09,Lahore,Fashion,Backpack,3,5711,0.1,15419.7,Card
+ORD-10451,2025-09-10,Multan,Fashion,T-Shirt,4,2879,0.15,9788.6,Card
+ORD-10452,2025-09-10,Multan,Home & Kitchen,Desk Lamp,2,2842,0.15,4831.4,Card
+ORD-10453,2025-09-11,Multan,Sports,Running Bottle,5,4495,0.15,19103.75,Cash
+ORD-10454,2025-09-12,Multan,Home & Kitchen,Blender,1,8912,0.1,8020.8,Bank Transfer
+ORD-10455,2025-09-12,Faisalabad,Beauty,Face Wash,4,1151,0.1,4143.6,Digital Wallet
+ORD-10457,2025-09-13,Karachi,Electronics,Smart Watch,4,12205,0.15,41497.0,Card
+ORD-10456,2025-09-13,Faisalabad,Sports,Football,5,4432,0.15,18836.0,Digital Wallet
+ORD-10458,2025-09-14,Multan,Electronics,Smart Watch,2,6937,0.0,13874.0,Bank Transfer
+ORD-10459,2025-09-14,Faisalabad,Sports,Yoga Mat,2,2955,0.15,5023.5,Card
+ORD-10460,2025-09-15,Lahore,Sports,Football,1,6663,0.15,5663.55,Bank Transfer
+ORD-10461,2025-09-15,Multan,Home & Kitchen,Cookware Set,4,6838,0.0,27352.0,Digital Wallet
+ORD-10462,2025-09-16,Lahore,Home & Kitchen,Blender,4,3736,0.1,13449.6,Bank Transfer
+ORD-10463,2025-09-17,Lahore,Electronics,Headphones,3,7303,0.15,18622.65,Cash
+ORD-10464,2025-09-17,Lahore,Sports,Football,1,4120,0.1,3708.0,Card
+ORD-10466,2025-09-18,Karachi,Fashion,Sneakers,3,879,0.1,2373.3,Bank Transfer
+ORD-10465,2025-09-18,Karachi,Electronics,Smart Watch,4,17190,0.15,58446.0,Cash
+ORD-10467,2025-09-19,Karachi,Fashion,Backpack,4,2574,0.1,9266.4,Card
+ORD-10468,2025-09-19,Islamabad,Beauty,Face Wash,5,2518,0.15,10701.5,Digital Wallet
+ORD-10469,2025-09-20,Karachi,Fashion,Backpack,1,2217,0.15,1884.45,Cash
+ORD-10470,2025-09-21,Lahore,Sports,Football,1,5221,0.0,5221.0,Cash
+ORD-10471,2025-09-21,Islamabad,Beauty,Sunscreen,5,1160,0.0,5800.0,Digital Wallet
+ORD-10472,2025-09-22,Faisalabad,Beauty,Moisturizer,5,872,0.05,4142.0,Digital Wallet
+ORD-10473,2025-09-22,Islamabad,Home & Kitchen,Blender,2,9005,0.05,17109.5,Digital Wallet
+ORD-10475,2025-09-23,Multan,Sports,Yoga Mat,4,6274,0.15,21331.6,Bank Transfer
+ORD-10474,2025-09-23,Islamabad,Beauty,Moisturizer,3,520,0.0,1560.0,Bank Transfer
+ORD-10476,2025-09-24,Lahore,Home & Kitchen,Water Bottle,4,2062,0.0,8248.0,Digital Wallet
+ORD-10477,2025-09-24,Lahore,Home & Kitchen,Desk Lamp,5,8446,0.05,40118.5,Bank Transfer
+ORD-10478,2025-09-25,Karachi,Sports,Running Bottle,3,2811,0.05,8011.35,Card
+ORD-10479,2025-09-26,Faisalabad,Beauty,Face Wash,5,3566,0.1,16047.0,Bank Transfer
+ORD-10480,2025-09-26,Lahore,Home & Kitchen,Blender,3,6190,0.15,15784.5,Cash
+ORD-10481,2025-09-27,Lahore,Beauty,Moisturizer,5,1489,0.05,7072.75,Digital Wallet
+ORD-10482,2025-09-27,Karachi,Sports,Football,4,1687,0.15,5735.8,Digital Wallet
+ORD-10483,2025-09-28,Multan,Electronics,Headphones,2,14985,0.15,25474.5,Cash
+ORD-10484,2025-09-28,Faisalabad,Fashion,Sneakers,3,1314,0.15,3350.7,Card
+ORD-10485,2025-09-29,Multan,Sports,Football,3,5757,0.05,16407.45,Bank Transfer
+ORD-10487,2025-09-30,Multan,Home & Kitchen,Water Bottle,2,5208,0.15,8853.6,Bank Transfer
+ORD-10486,2025-09-30,Lahore,Electronics,Smart Watch,3,8107,0.05,23104.95,Card
+ORD-10488,2025-10-01,Karachi,Beauty,Face Wash,2,3643,0.0,7286.0,Bank Transfer
+ORD-10489,2025-10-01,Lahore,Beauty,Sunscreen,4,3220,0.0,12880.0,Card
+ORD-10490,2025-10-02,Islamabad,Home & Kitchen,Blender,5,1420,0.15,6035.0,Digital Wallet
+ORD-10491,2025-10-02,Multan,Electronics,Wireless Mouse,5,15078,0.15,64081.5,Digital Wallet
+ORD-10492,2025-10-03,Karachi,Beauty,Moisturizer,3,3486,0.1,9412.2,Card
+ORD-10493,2025-10-03,Multan,Home & Kitchen,Desk Lamp,2,2365,0.15,4020.5,Cash
+ORD-10494,2025-10-04,Lahore,Fashion,Sneakers,2,1509,0.0,3018.0,Bank Transfer
+ORD-10496,2025-10-05,Lahore,Fashion,Backpack,3,1674,0.15,4268.7,Cash
+ORD-10495,2025-10-05,Multan,Home & Kitchen,Desk Lamp,3,5685,0.15,14496.75,Card
+ORD-10497,2025-10-06,Islamabad,Electronics,Headphones,3,16265,0.0,48795.0,Cash
+ORD-10498,2025-10-06,Lahore,Fashion,Backpack,2,3368,0.1,6062.4,Bank Transfer
+ORD-10499,2025-10-07,Faisalabad,Electronics,Smart Watch,5,3308,0.0,16540.0,Digital Wallet
+ORD-10500,2025-10-07,Multan,Fashion,Sneakers,4,1896,0.05,7204.8,Cash
+ORD-10501,2025-10-08,Multan,Sports,Yoga Mat,1,1117,0.1,1005.3,Card
+ORD-10502,2025-10-08,Islamabad,Beauty,Hair Dryer,5,2961,0.1,13324.5,Bank Transfer
+ORD-10503,2025-10-09,Multan,Beauty,Hair Dryer,4,501,0.1,1803.6,Bank Transfer
+ORD-10504,2025-10-10,Lahore,Home & Kitchen,Blender,4,7921,0.0,31684.0,Digital Wallet
+ORD-10505,2025-10-10,Faisalabad,Fashion,Hoodie,1,1972,0.1,1774.8,Bank Transfer
+ORD-10507,2025-10-11,Islamabad,Fashion,Sneakers,2,5118,0.1,9212.4,Bank Transfer
+ORD-10506,2025-10-11,Karachi,Home & Kitchen,Blender,2,4992,0.0,9984.0,Bank Transfer
+ORD-10508,2025-10-12,Lahore,Sports,Football,2,3539,0.1,6370.2,Digital Wallet
+ORD-10509,2025-10-12,Faisalabad,Sports,Running Bottle,1,2861,0.1,2574.9,Digital Wallet
+ORD-10510,2025-10-13,Faisalabad,Beauty,Sunscreen,5,632,0.1,2844.0,Cash
+ORD-10511,2025-10-14,Karachi,Fashion,T-Shirt,4,4014,0.15,13647.6,Cash
+ORD-10512,2025-10-14,Islamabad,Electronics,Wireless Mouse,5,5167,0.0,25835.0,Bank Transfer
+ORD-10513,2025-10-15,Lahore,Home & Kitchen,Water Bottle,4,4637,0.15,15765.8,Bank Transfer
+ORD-10514,2025-10-15,Karachi,Beauty,Moisturizer,1,4126,0.1,3713.4,Card
+ORD-10516,2025-10-16,Islamabad,Home & Kitchen,Blender,5,3937,0.1,17716.5,Card
+ORD-10515,2025-10-16,Islamabad,Fashion,T-Shirt,5,3727,0.15,15839.75,Bank Transfer
+ORD-10517,2025-10-17,Islamabad,Home & Kitchen,Water Bottle,4,7667,0.1,27601.2,Digital Wallet
+ORD-10518,2025-10-17,Karachi,Fashion,Hoodie,2,4109,0.0,8218.0,Digital Wallet
+ORD-10519,2025-10-18,Lahore,Beauty,Sunscreen,4,1585,0.05,6023.0,Bank Transfer
+ORD-10520,2025-10-19,Karachi,Beauty,Sunscreen,5,2040,0.1,9180.0,Card
+ORD-10521,2025-10-19,Islamabad,Sports,Football,4,1267,0.05,4814.6,Digital Wallet
+ORD-10522,2025-10-20,Faisalabad,Electronics,Keyboard,3,12351,0.0,37053.0,Bank Transfer
+ORD-10523,2025-10-20,Lahore,Sports,Football,1,1358,0.15,1154.3,Cash
+ORD-10525,2025-10-21,Karachi,Fashion,Backpack,2,3423,0.05,6503.7,Card
+ORD-10524,2025-10-21,Karachi,Fashion,T-Shirt,3,3768,0.0,11304.0,Cash
+ORD-10526,2025-10-22,Islamabad,Sports,Football,1,6255,0.15,5316.75,Bank Transfer
+ORD-10528,2025-10-23,Islamabad,Beauty,Moisturizer,3,3938,0.0,11814.0,Digital Wallet
+ORD-10527,2025-10-23,Lahore,Beauty,Moisturizer,3,1889,0.05,5383.65,Digital Wallet
+ORD-10529,2025-10-24,Multan,Home & Kitchen,Water Bottle,4,9223,0.05,35047.4,Card
+ORD-10530,2025-10-24,Karachi,Home & Kitchen,Cookware Set,4,5344,0.1,19238.4,Card
+ORD-10531,2025-10-25,Faisalabad,Fashion,T-Shirt,5,2180,0.05,10355.0,Digital Wallet
+ORD-10532,2025-10-25,Karachi,Sports,Dumbbells,1,4464,0.0,4464.0,Bank Transfer
+ORD-10533,2025-10-26,Islamabad,Fashion,Backpack,3,3454,0.1,9325.8,Bank Transfer
+ORD-10534,2025-10-26,Faisalabad,Fashion,Hoodie,3,5815,0.05,16572.75,Card
+ORD-10535,2025-10-27,Lahore,Beauty,Face Wash,5,991,0.15,4211.75,Cash
+ORD-10537,2025-10-28,Karachi,Electronics,Keyboard,4,15979,0.0,63916.0,Card
+ORD-10536,2025-10-28,Islamabad,Sports,Running Bottle,1,1402,0.05,1331.9,Digital Wallet
+ORD-10538,2025-10-29,Lahore,Sports,Running Bottle,3,3956,0.0,11868.0,Cash
+ORD-10539,2025-10-29,Islamabad,Beauty,Hair Dryer,1,3863,0.1,3476.7,Cash
+ORD-10540,2025-10-30,Multan,Fashion,Hoodie,3,2558,0.1,6906.6,Cash
+ORD-10541,2025-10-30,Islamabad,Fashion,Sneakers,1,2171,0.15,1845.35,Card
+ORD-10542,2025-10-31,Karachi,Sports,Yoga Mat,4,4516,0.15,15354.4,Bank Transfer
+ORD-10543,2025-10-31,Lahore,Sports,Football,4,1024,0.1,3686.4,Card
+ORD-10544,2025-11-01,Multan,Electronics,Keyboard,3,16891,0.15,43072.05,Digital Wallet
+ORD-10546,2025-11-02,Islamabad,Fashion,Hoodie,5,1268,0.1,5706.0,Cash
+ORD-10545,2025-11-02,Faisalabad,Electronics,Headphones,5,10693,0.15,45445.25,Cash
+ORD-10548,2025-11-03,Islamabad,Electronics,Keyboard,4,5981,0.15,20335.4,Bank Transfer
+ORD-10547,2025-11-03,Karachi,Fashion,Backpack,1,3000,0.1,2700.0,Card
+ORD-10549,2025-11-04,Lahore,Home & Kitchen,Water Bottle,5,9054,0.1,40743.0,Card
+ORD-10550,2025-11-04,Karachi,Fashion,Sneakers,2,5005,0.1,9009.0,Card
+ORD-10551,2025-11-05,Lahore,Home & Kitchen,Blender,2,8293,0.1,14927.4,Card
+ORD-10552,2025-11-06,Karachi,Beauty,Sunscreen,1,1274,0.15,1082.9,Bank Transfer
+ORD-10553,2025-11-06,Lahore,Beauty,Moisturizer,5,2592,0.15,11016.0,Cash
+ORD-10554,2025-11-07,Karachi,Sports,Dumbbells,4,1947,0.15,6619.8,Card
+ORD-10555,2025-11-07,Karachi,Fashion,Backpack,4,5277,0.05,20052.6,Digital Wallet
+ORD-10557,2025-11-08,Lahore,Sports,Yoga Mat,3,3428,0.0,10284.0,Cash
+ORD-10556,2025-11-08,Karachi,Beauty,Face Wash,4,2283,0.1,8218.8,Cash
+ORD-10558,2025-11-09,Karachi,Sports,Football,2,4767,0.0,9534.0,Bank Transfer
+ORD-10559,2025-11-09,Faisalabad,Electronics,Headphones,2,2063,0.1,3713.4,Cash
+ORD-10560,2025-11-10,Faisalabad,Sports,Yoga Mat,5,1159,0.1,5215.5,Card
+ORD-10561,2025-11-11,Faisalabad,Fashion,T-Shirt,2,2148,0.15,3651.6,Bank Transfer
+ORD-10562,2025-11-11,Lahore,Fashion,Hoodie,2,3330,0.15,5661.0,Digital Wallet
+ORD-10563,2025-11-12,Karachi,Electronics,Keyboard,1,15574,0.15,13237.9,Card
+ORD-10564,2025-11-12,Lahore,Electronics,Headphones,2,11826,0.15,20104.2,Cash
+ORD-10565,2025-11-13,Lahore,Electronics,Keyboard,4,14125,0.1,50850.0,Bank Transfer
+ORD-10566,2025-11-13,Lahore,Beauty,Sunscreen,1,1546,0.05,1468.7,Bank Transfer
+ORD-10567,2025-11-14,Faisalabad,Home & Kitchen,Cookware Set,1,6339,0.15,5388.15,Digital Wallet
+ORD-10569,2025-11-15,Faisalabad,Electronics,Wireless Mouse,4,4926,0.1,17733.6,Bank Transfer
+ORD-10568,2025-11-15,Faisalabad,Fashion,Hoodie,2,1640,0.05,3116.0,Card
+ORD-10570,2025-11-16,Lahore,Sports,Yoga Mat,3,5029,0.0,15087.0,Bank Transfer
+ORD-10571,2025-11-16,Lahore,Home & Kitchen,Desk Lamp,3,1388,0.0,4164.0,Cash
+ORD-10572,2025-11-17,Islamabad,Fashion,Backpack,1,6476,0.15,5504.6,Bank Transfer
+ORD-10573,2025-11-17,Karachi,Electronics,Smart Watch,1,13329,0.05,12662.55,Cash
+ORD-10574,2025-11-18,Karachi,Home & Kitchen,Water Bottle,2,4304,0.05,8177.6,Cash
+ORD-10575,2025-11-18,Multan,Sports,Yoga Mat,4,6886,0.0,27544.0,Digital Wallet
+ORD-10576,2025-11-19,Karachi,Electronics,Wireless Mouse,4,3058,0.0,12232.0,Cash
+ORD-10578,2025-11-20,Faisalabad,Sports,Football,4,5323,0.05,20227.4,Cash
+ORD-10577,2025-11-20,Faisalabad,Home & Kitchen,Blender,5,9384,0.0,46920.0,Bank Transfer
+ORD-10579,2025-11-21,Karachi,Electronics,Smart Watch,4,16979,0.15,57728.6,Cash
+ORD-10580,2025-11-21,Islamabad,Electronics,Keyboard,1,17017,0.0,17017.0,Card
+ORD-10581,2025-11-22,Faisalabad,Fashion,T-Shirt,4,2121,0.0,8484.0,Digital Wallet
+ORD-10582,2025-11-22,Islamabad,Fashion,Sneakers,3,1245,0.15,3174.75,Digital Wallet
+ORD-10583,2025-11-23,Islamabad,Fashion,Hoodie,5,5001,0.15,21254.25,Cash
+ORD-10584,2025-11-23,Karachi,Electronics,Wireless Mouse,1,5226,0.05,4964.7,Bank Transfer
+ORD-10585,2025-11-24,Lahore,Sports,Running Bottle,5,5386,0.05,25583.5,Bank Transfer
+ORD-10586,2025-11-25,Karachi,Electronics,Keyboard,2,3014,0.15,5123.8,Digital Wallet
+ORD-10587,2025-11-25,Karachi,Fashion,Backpack,1,5272,0.05,5008.4,Card
+ORD-10589,2025-11-26,Lahore,Home & Kitchen,Blender,1,9105,0.0,9105.0,Bank Transfer
+ORD-10588,2025-11-26,Lahore,Beauty,Sunscreen,3,826,0.1,2230.2,Cash
+ORD-10590,2025-11-27,Karachi,Fashion,Backpack,5,3965,0.05,18833.75,Cash
+ORD-10591,2025-11-27,Islamabad,Sports,Dumbbells,2,6228,0.05,11833.2,Cash
+ORD-10592,2025-11-28,Lahore,Sports,Dumbbells,3,4918,0.0,14754.0,Digital Wallet
+ORD-10593,2025-11-29,Karachi,Electronics,Wireless Mouse,5,6801,0.0,34005.0,Cash
+ORD-10594,2025-11-29,Islamabad,Beauty,Sunscreen,1,1687,0.0,1687.0,Cash
+ORD-10595,2025-11-30,Islamabad,Sports,Running Bottle,2,6741,0.05,12807.9,Cash
+ORD-10596,2025-11-30,Islamabad,Beauty,Moisturizer,4,3515,0.05,13357.0,Bank Transfer
+ORD-10598,2025-12-01,Karachi,Electronics,Wireless Mouse,1,15383,0.05,14613.85,Cash
+ORD-10597,2025-12-01,Lahore,Electronics,Headphones,5,3505,0.0,17525.0,Cash
+ORD-10600,2025-12-02,Karachi,Home & Kitchen,Blender,5,9127,0.05,43353.25,Cash
+ORD-10599,2025-12-02,Islamabad,Electronics,Headphones,3,7514,0.1,20287.8,Cash
+ORD-10601,2025-12-03,Faisalabad,Electronics,Keyboard,3,6970,0.0,20910.0,Card
+ORD-10602,2025-12-04,Karachi,Electronics,Keyboard,1,5135,0.0,5135.0,Digital Wallet
+ORD-10603,2025-12-04,Karachi,Sports,Running Bottle,3,2468,0.05,7033.8,Cash
+ORD-10604,2025-12-05,Multan,Beauty,Hair Dryer,1,1582,0.0,1582.0,Card
+ORD-10605,2025-12-05,Islamabad,Beauty,Moisturizer,1,1161,0.15,986.85,Cash
+ORD-10606,2025-12-06,Faisalabad,Sports,Running Bottle,3,3690,0.05,10516.5,Cash
+ORD-10607,2025-12-06,Multan,Electronics,Wireless Mouse,3,7740,0.1,20898.0,Digital Wallet
+ORD-10608,2025-12-07,Karachi,Fashion,Hoodie,3,2672,0.0,8016.0,Cash
+ORD-10610,2025-12-08,Lahore,Fashion,Hoodie,1,1373,0.05,1304.35,Card
+ORD-10609,2025-12-08,Faisalabad,Beauty,Moisturizer,3,921,0.15,2348.55,Card
+ORD-10611,2025-12-09,Faisalabad,Fashion,Sneakers,3,6122,0.0,18366.0,Digital Wallet
+ORD-10612,2025-12-09,Faisalabad,Fashion,T-Shirt,2,4093,0.05,7776.7,Card
+ORD-10613,2025-12-10,Multan,Home & Kitchen,Cookware Set,2,2061,0.0,4122.0,Bank Transfer
+ORD-10614,2025-12-10,Faisalabad,Electronics,Keyboard,5,1995,0.05,9476.25,Cash
+ORD-10615,2025-12-11,Multan,Beauty,Hair Dryer,3,526,0.0,1578.0,Card
+ORD-10616,2025-12-11,Multan,Sports,Dumbbells,3,6778,0.1,18300.6,Digital Wallet
+ORD-10617,2025-12-12,Multan,Home & Kitchen,Water Bottle,1,2089,0.0,2089.0,Bank Transfer
+ORD-10618,2025-12-13,Karachi,Electronics,Wireless Mouse,4,15783,0.0,63132.0,Bank Transfer
+ORD-10619,2025-12-13,Multan,Home & Kitchen,Cookware Set,5,8076,0.05,38361.0,Cash
+ORD-10621,2025-12-14,Lahore,Beauty,Moisturizer,5,2445,0.05,11613.75,Bank Transfer
+ORD-10620,2025-12-14,Faisalabad,Sports,Running Bottle,5,6202,0.1,27909.0,Cash
+ORD-10622,2025-12-15,Lahore,Fashion,Sneakers,4,5263,0.15,17894.2,Digital Wallet
+ORD-10623,2025-12-15,Islamabad,Home & Kitchen,Water Bottle,2,4362,0.05,8287.8,Bank Transfer
+ORD-10624,2025-12-16,Karachi,Electronics,Keyboard,5,13010,0.1,58545.0,Bank Transfer
+ORD-10625,2025-12-16,Lahore,Sports,Running Bottle,3,4196,0.15,10699.8,Card
+ORD-10626,2025-12-17,Karachi,Fashion,Sneakers,1,4158,0.0,4158.0,Cash
+ORD-10627,2025-12-18,Faisalabad,Sports,Football,1,4946,0.1,4451.4,Card
+ORD-10628,2025-12-18,Karachi,Fashion,Hoodie,5,4712,0.0,23560.0,Cash
+ORD-10630,2025-12-19,Faisalabad,Beauty,Sunscreen,3,425,0.05,1211.25,Digital Wallet
+ORD-10629,2025-12-19,Karachi,Electronics,Keyboard,4,14472,0.0,57888.0,Cash
+ORD-10631,2025-12-20,Multan,Electronics,Keyboard,1,11839,0.15,10063.15,Digital Wallet
+ORD-10632,2025-12-20,Faisalabad,Home & Kitchen,Cookware Set,3,4925,0.1,13297.5,Card
+ORD-10633,2025-12-21,Islamabad,Sports,Running Bottle,3,4211,0.05,12001.35,Card
+ORD-10634,2025-12-22,Lahore,Beauty,Face Wash,5,3059,0.1,13765.5,Bank Transfer
+ORD-10635,2025-12-22,Karachi,Fashion,Backpack,4,4281,0.15,14555.4,Digital Wallet
+ORD-10636,2025-12-23,Faisalabad,Sports,Dumbbells,4,2079,0.1,7484.4,Digital Wallet
+ORD-10637,2025-12-23,Karachi,Fashion,Sneakers,3,5922,0.05,16877.7,Bank Transfer
+ORD-10639,2025-12-24,Multan,Home & Kitchen,Water Bottle,3,6982,0.0,20946.0,Card
+ORD-10638,2025-12-24,Faisalabad,Beauty,Hair Dryer,4,2286,0.15,7772.4,Bank Transfer
+ORD-10640,2025-12-25,Multan,Sports,Running Bottle,4,1049,0.1,3776.4,Digital Wallet
+ORD-10641,2025-12-25,Islamabad,Home & Kitchen,Cookware Set,4,1843,0.15,6266.2,Digital Wallet
+ORD-10642,2025-12-26,Islamabad,Home & Kitchen,Cookware Set,1,4153,0.05,3945.35,Cash
+ORD-10643,2025-12-27,Faisalabad,Sports,Yoga Mat,1,5112,0.05,4856.4,Bank Transfer
+ORD-10644,2025-12-27,Faisalabad,Fashion,Backpack,3,1595,0.15,4067.25,Bank Transfer
+ORD-10645,2025-12-28,Islamabad,Home & Kitchen,Desk Lamp,3,3738,0.05,10653.3,Digital Wallet
+ORD-10646,2025-12-28,Lahore,Sports,Yoga Mat,1,4739,0.1,4265.1,Card
+ORD-10647,2025-12-29,Multan,Electronics,Smart Watch,2,6537,0.1,11766.6,Bank Transfer
+ORD-10648,2025-12-29,Multan,Beauty,Sunscreen,3,2314,0.15,5900.7,Cash
+ORD-10649,2025-12-30,Multan,Fashion,Hoodie,2,5257,0.1,9462.6,Cash
+ORD-10650,2025-12-31,Lahore,Fashion,T-Shirt,4,1514,0.05,5753.2,Card
